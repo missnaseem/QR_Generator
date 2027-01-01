@@ -1,5 +1,3 @@
-# QR_Generator
-
 # QR Code Generator Using Python
 
 ## Project Overview
